@@ -86,3 +86,5 @@ UPSTASH_REDIS_REST_TOKEN=你的-upstash-token
 ```
 
 内部判定字段不会返回给客户端。
+
+[MITNC-1.0](LICENSE) · [Independent work by bennix only / 仅限 bennix 可独立授权的原创内容](LICENSING.md)
